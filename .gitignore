@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.log
+.env
+*.exe
+*.obj
+*.o
+*.zip
+engine/bin/
+.venv/
+.DS_Store
